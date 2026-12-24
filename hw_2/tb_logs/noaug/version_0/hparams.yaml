@@ -1,0 +1,11 @@
+augment: false
+batch_size: 128
+data_dir: data
+lr: 0.02
+num_workers: 0
+opt: sgd
+p_conv: 0.1
+p_fc: 0.3
+sched: plateau
+val_size: 10000
+wd: 0.0005

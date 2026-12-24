@@ -1,0 +1,11 @@
+augment: true
+batch_size: 128
+data_dir: data
+lr: 0.005
+num_workers: 0
+opt: adamw
+p_conv: 0.1
+p_fc: 0.3
+sched: onecycle
+val_size: 10000
+wd: 0.01
